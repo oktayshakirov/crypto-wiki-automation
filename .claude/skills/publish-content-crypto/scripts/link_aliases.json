@@ -561,5 +561,25 @@
     "skip_files": [
       "gemini"
     ]
+  },
+  "/posts/how-do-interest-rates-affect-crypto": {
+    "phrases": [
+      "interest rate hikes",
+      "interest rate hike",
+      "interest rate cuts",
+      "rate hikes",
+      "rate hike",
+      "rate cuts",
+      "interest rates",
+      "Federal Reserve"
+    ],
+    "ci": true,
+    "skip_files": [
+      "donald-trump",
+      "nexo",
+      "variational",
+      "ai-and-blockchain",
+      "central-bank-digital-currencies"
+    ]
   }
 }

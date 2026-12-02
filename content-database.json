@@ -159,6 +159,10 @@
     "jeff.yan": {
       "slug": "jeff-yan",
       "title": "Jeff Yan"
+    },
+    "gary.gensler": {
+      "slug": "gary-gensler",
+      "title": "Gary Gensler"
     }
   },
   "exchanges": {
@@ -646,7 +650,7 @@
     "non-fungible tokens": "nft"
   },
   "next_orders": {
-    "crypto_ogs": 41,
+    "crypto_ogs": 42,
     "exchanges": 37,
     "posts": 32
   }

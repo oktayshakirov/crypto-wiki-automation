@@ -311,6 +311,10 @@
     "variational": {
       "slug": "variational",
       "title": "Variational"
+    },
+    "etoro": {
+      "slug": "etoro",
+      "title": "eToro"
     }
   },
   "posts": {
@@ -655,7 +659,7 @@
   },
   "next_orders": {
     "crypto_ogs": 42,
-    "exchanges": 37,
+    "exchanges": 38,
     "posts": 33
   }
 }

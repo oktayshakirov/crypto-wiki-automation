@@ -478,6 +478,15 @@
       "North Korean hackers"
     ]
   },
+  "/posts/can-quantum-computers-break-bitcoin": {
+    "phrases": [
+      "quantum-resistant wallets",
+      "break Bitcoin's encryption",
+      "quantum attack on Bitcoin",
+      "quantum threat to Bitcoin"
+    ],
+    "ci": true
+  },
   "/posts/quantum-computers-and-crypto": {
     "phrases": [
       "quantum computers",

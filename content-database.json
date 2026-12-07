@@ -163,6 +163,10 @@
     "gary.gensler": {
       "slug": "gary-gensler",
       "title": "Gary Gensler"
+    },
+    "adam.back": {
+      "slug": "adam-back",
+      "title": "Adam Back"
     }
   },
   "exchanges": {
@@ -662,7 +666,7 @@
     "non-fungible tokens": "nft"
   },
   "next_orders": {
-    "crypto_ogs": 42,
+    "crypto_ogs": 43,
     "exchanges": 38,
     "posts": 34
   }

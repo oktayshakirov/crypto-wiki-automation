@@ -596,5 +596,20 @@
       "Gary Gensler",
       "Gensler"
     ]
+  },
+  "/posts/what-causes-a-crypto-crash": {
+    "phrases": [
+      "crypto crash",
+      "crypto crashes",
+      "market crash",
+      "market crashes",
+      "Bitcoin crash",
+      "price crash",
+      "price crashes",
+      "sell-off",
+      "sell-offs",
+      "flash crash"
+    ],
+    "ci": true
   }
 }

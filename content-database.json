@@ -629,6 +629,10 @@
     "can.quantum.computers.break.bitcoin": {
       "slug": "can-quantum-computers-break-bitcoin",
       "title": "Can Quantum Computers Break Bitcoin?"
+    },
+    "what.causes.a.crypto.crash": {
+      "slug": "what-causes-a-crypto-crash",
+      "title": "What Causes a Crypto Crash?"
     }
   },
   "tools": {
@@ -660,6 +664,6 @@
   "next_orders": {
     "crypto_ogs": 42,
     "exchanges": 38,
-    "posts": 33
+    "posts": 34
   }
 }

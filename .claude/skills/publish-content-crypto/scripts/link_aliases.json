@@ -611,5 +611,12 @@
       "flash crash"
     ],
     "ci": true
+  },
+  "/posts/what-are-privacy-coins": {
+    "phrases": [
+      "privacy coins",
+      "privacy coin"
+    ],
+    "ci": true
   }
 }

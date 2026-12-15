@@ -637,6 +637,10 @@
     "what.causes.a.crypto.crash": {
       "slug": "what-causes-a-crypto-crash",
       "title": "What Causes a Crypto Crash?"
+    },
+    "what.are.privacy.coins": {
+      "slug": "what-are-privacy-coins",
+      "title": "What Are Privacy Coins?"
     }
   },
   "tools": {
@@ -668,6 +672,6 @@
   "next_orders": {
     "crypto_ogs": 43,
     "exchanges": 38,
-    "posts": 34
+    "posts": 35
   }
 }

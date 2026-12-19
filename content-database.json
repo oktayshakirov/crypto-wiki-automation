@@ -319,6 +319,10 @@
     "etoro": {
       "slug": "etoro",
       "title": "eToro"
+    },
+    "polymarket": {
+      "slug": "polymarket",
+      "title": "Polymarket"
     }
   },
   "posts": {
@@ -671,7 +675,7 @@
   },
   "next_orders": {
     "crypto_ogs": 43,
-    "exchanges": 38,
+    "exchanges": 39,
     "posts": 35
   }
 }

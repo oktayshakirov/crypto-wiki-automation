@@ -618,5 +618,14 @@
       "privacy coin"
     ],
     "ci": true
+  },
+  "/crypto-ogs/winklevoss-twins": {
+    "phrases": [
+      "Winklevoss twins",
+      "Cameron and Tyler Winklevoss",
+      "Tyler and Cameron Winklevoss",
+      "Winklevoss brothers"
+    ],
+    "ci": true
   }
 }

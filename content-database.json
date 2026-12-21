@@ -167,6 +167,10 @@
     "adam.back": {
       "slug": "adam-back",
       "title": "Adam Back"
+    },
+    "winklevoss.twins": {
+      "slug": "winklevoss-twins",
+      "title": "Winklevoss Twins"
     }
   },
   "exchanges": {
@@ -674,7 +678,7 @@
     "non-fungible tokens": "nft"
   },
   "next_orders": {
-    "crypto_ogs": 43,
+    "crypto_ogs": 44,
     "exchanges": 39,
     "posts": 35
   }

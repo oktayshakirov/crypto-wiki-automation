@@ -627,5 +627,11 @@
       "Winklevoss brothers"
     ],
     "ci": true
+  },
+  "/posts/what-is-xrp": {
+    "phrases": [
+      "XRP Ledger",
+      "XRP"
+    ]
   }
 }

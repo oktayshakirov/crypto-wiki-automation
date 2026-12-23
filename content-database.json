@@ -649,6 +649,10 @@
     "what.are.privacy.coins": {
       "slug": "what-are-privacy-coins",
       "title": "What Are Privacy Coins?"
+    },
+    "what.is.xrp": {
+      "slug": "what-is-xrp",
+      "title": "What Is XRP?"
     }
   },
   "tools": {
@@ -680,6 +684,6 @@
   "next_orders": {
     "crypto_ogs": 44,
     "exchanges": 39,
-    "posts": 35
+    "posts": 36
   }
 }

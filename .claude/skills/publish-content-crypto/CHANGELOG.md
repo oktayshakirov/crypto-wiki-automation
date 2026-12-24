@@ -1,5 +1,15 @@
 # Changelog - publish-content-crypto
 
+## 2026-12-24 - Banner preview before sharing
+
+**What changed:** new `scripts/preview_banner.py`, and Step 6 now requires looking at its
+output before the Share workflow runs. Step 6 also covers how to repair a bad banner.
+
+**Trigger:** the DAC8 share posted a banner with a black photo area to Telegram and
+Instagram although the deploy gate had passed. The same render was correct a few minutes
+later. Likely cause: APITemplate fetched the photo from a region the deploy had not
+reached yet (not proven). Checking the banner after the run is too late, it is public.
+
 ## 2026-10-15 - Image and ad placement rules
 
 **What changed:** SKILL.md gained an "Image and ad placement" section that overrides the

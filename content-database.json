@@ -653,6 +653,10 @@
     "what.is.xrp": {
       "slug": "what-is-xrp",
       "title": "What Is XRP?"
+    },
+    "what.is.dac8": {
+      "slug": "what-is-dac8",
+      "title": "What Is DAC8?"
     }
   },
   "tools": {
@@ -684,6 +688,6 @@
   "next_orders": {
     "crypto_ogs": 44,
     "exchanges": 39,
-    "posts": 36
+    "posts": 37
   }
 }

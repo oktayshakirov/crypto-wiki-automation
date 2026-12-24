@@ -31,12 +31,14 @@ quality gate, reviewed by a human, and then deployed and shared by
 
 | Path | Contents |
 |---|---|
-| `.claude/skills/publish-content-crypto/` | The agent skill: the full run, the quality gate and the image picker |
 | `post_guidelines.md`, `exchange_guidelines.md`, `crypto_og_guidelines.md` | House style and structure for each content type |
 | `content-database.json` | The index of everything published, used for topic gaps and link validation |
 | `content/`, `images/` | Generated articles and images, before they are copied into the site repo |
 | `*.json` (root) | Committed snapshots of the n8n workflows |
 | `scripts/verify_socials.py` | Resolve-checks social and app links before they go into an exchange review |
+
+The agent skill that runs all of this, with its quality gate and image picker, is
+kept in a private repo.
 
 ### n8n workflows
 
@@ -59,9 +61,8 @@ repo.
 - Python 3 for the skill scripts
 
 The sister pipeline for [tinnitushelp.me](https://tinnitushelp.me) is
-[tinnitus-help-automation](https://github.com/oktayshakirov/tinnitus-help-automation);
-the videos for both sites come from
-[video-edit-automation](https://github.com/oktayshakirov/video-edit-automation).
+[tinnitus-help-automation](https://github.com/oktayshakirov/tinnitus-help-automation).
+The videos for both sites come from a separate, private pipeline.
 
 ## Author
 

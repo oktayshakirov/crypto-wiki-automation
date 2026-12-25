@@ -657,6 +657,10 @@
     "what.is.dac8": {
       "slug": "what-is-dac8",
       "title": "What Is DAC8?"
+    },
+    "what.happens.if.your.exchange.closes": {
+      "slug": "what-happens-if-your-exchange-closes",
+      "title": "What Happens If Your Exchange Closes?"
     }
   },
   "tools": {
@@ -688,6 +692,6 @@
   "next_orders": {
     "crypto_ogs": 44,
     "exchanges": 39,
-    "posts": 37
+    "posts": 38
   }
 }

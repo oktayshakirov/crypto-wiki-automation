@@ -171,6 +171,10 @@
     "winklevoss.twins": {
       "slug": "winklevoss-twins",
       "title": "Winklevoss Twins"
+    },
+    "larry.fink": {
+      "slug": "larry-fink",
+      "title": "Larry Fink"
     }
   },
   "exchanges": {
@@ -690,7 +694,7 @@
     "non-fungible tokens": "nft"
   },
   "next_orders": {
-    "crypto_ogs": 44,
+    "crypto_ogs": 45,
     "exchanges": 39,
     "posts": 38
   }

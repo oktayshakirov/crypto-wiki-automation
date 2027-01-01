@@ -331,6 +331,10 @@
     "polymarket": {
       "slug": "polymarket",
       "title": "Polymarket"
+    },
+    "revolut": {
+      "slug": "revolut",
+      "title": "Revolut"
     }
   },
   "posts": {
@@ -695,7 +699,7 @@
   },
   "next_orders": {
     "crypto_ogs": 45,
-    "exchanges": 39,
+    "exchanges": 40,
     "posts": 38
   }
 }
